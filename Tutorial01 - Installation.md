@@ -22,7 +22,7 @@ With `-g` option, npm installs the module globally and you can run coz simply by
 (It may need to be run via `sudo`)
 
 Show the coz version to check install is successfully.
-The latest version `1.0.6` will be shown unless you specified older.
+The latest version `1.0.7` will be shown unless you specified older.
 
 ```bash
 # Show coz version.
@@ -38,8 +38,10 @@ ___
 ### Tutorials
 
 <!-- Tutorials start -->
-+ [01 - Installation](tutorial-01 - Installation.html)
-+ [02 - Render bud files](tutorial-02 - Render bud files.html)
+
++ [01 - Installation][tutorial_01_installation_url]
++ [02 - Render bud files][tutorial_02_render_bud_files_url]
++ [03 - Digging deeper on bud][tutorial_03_digging_deeper_on_bud_url]
 
 <!-- Tutorials end -->
 
@@ -50,13 +52,15 @@ ___
 + [nvm][nvm_url]
 + [coz @ npm][my_npm_url]
 
-<!-- Links start -->
-+ [nodejs_url](http://nodejs.org/)
-+ [nodejs_download_url](https://nodejs.org/download/)
-+ [npm_url](https://www.npmjs.com/)
-+ [nvm_url](https://github.com/creationix/nvm)
-+ [tutorial_install_url](./tutorial-01.Installation.html)
-+ [tutorial_programmatic_url](?)
-+ [my_npm_url](http://www.npmjs.org/package/coz)
+<!-- URLs start -->
 
-<!-- Links end -->
+[nodejs_url]: http://nodejs.org/
+[nodejs_download_url]: https://nodejs.org/download/
+[npm_url]: https://www.npmjs.com/
+[nvm_url]: https://github.com/creationix/nvm
+[my_npm_url]: http://www.npmjs.org/package/coz
+[tutorial_01_installation_url]: 01%20-%20Installation.md
+[tutorial_02_render_bud_files_url]: 02%20-%20Render%20bud%20files.md
+[tutorial_03_digging_deeper_on_bud_url]: 03%20-%20Digging%20deeper%20on%20bud.md
+
+<!-- URLs end -->
