@@ -24,7 +24,7 @@ With `-g` option, npm installs the module globally and you can run coz simply by
 (It may need to be run via `sudo`)
 
 Show the coz version to check install is successfully.
-The latest version `1.0.13` will be shown unless you specified older.
+The latest version `1.0.14` will be shown unless you specified older.
 
 ```bash
 # Show coz version.
@@ -37,7 +37,7 @@ If you do not want do it globally, install it local and use [programmatic API][t
 
 ___
 
-### See also
+### See Also
 
 <!-- See also start -->
 
